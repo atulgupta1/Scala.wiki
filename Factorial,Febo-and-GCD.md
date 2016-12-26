@@ -6,3 +6,13 @@
 
 def factorial(x:Int,res :Int)  : Int = 
     if(x == 0 ) res  else factorial(x-1,x*res)
+
+
+
+  def febo(n :Int): Int = {
+    
+    if(n <= 2)
+      1
+    else
+      febo(n-1)+febo(n-2)
+  }
